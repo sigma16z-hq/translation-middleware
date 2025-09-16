@@ -1,0 +1,34 @@
+{
+  "name": "translation-middleware",
+  "version": "1.0.0",
+  "description": "Monorepo for translation middleware service with streaming capabilities",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "pnpm --filter backend start",
+    "dev": "pnpm --filter backend dev",
+    "test": "pnpm --filter backend test",
+    "build": "pnpm --filter backend build",
+    "install-all": "pnpm install",
+    "clean": "pnpm --filter backend clean"
+  },
+  "keywords": [
+    "monorepo",
+    "translation",
+    "middleware",
+    "streaming",
+    "koa",
+    "litellm"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "pnpm": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
